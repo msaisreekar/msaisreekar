@@ -1,0 +1,15 @@
+{
+  "name": "profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@fontsource/funnel-display": "^6.0.0",
+    "@fontsource/funnel-sans": "^6.0.0",
+    "opentype.js": "^2.0.2",
+    "sharp": "^0.35.6",
+    "wawoff2": "^2.0.1"
+  }
+}
